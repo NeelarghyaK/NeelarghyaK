@@ -265,7 +265,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 </svg>
 """
 
-out = Path(__file__).resolve().parent.parent / "assets" / "coder-scene.svg"
+out = Path(__file__).resolve().parent.parent / "assets" / "options" / "set0-coder" / "coder-scene.svg"
 out.parent.mkdir(exist_ok=True)
 out.write_text(svg, encoding="utf-8")
 print(f"wrote {out} ({len(svg)} bytes)")

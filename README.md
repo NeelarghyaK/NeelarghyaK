@@ -1,53 +1,24 @@
 <p align="center">
-  <img src="assets/coder-scene.svg" width="576" alt="Pixel-art me typing at a laptop at night, then waving hello" />
+  <img src="assets/meadow.svg" width="100%" alt="Pixel animals wandering across, and a bird that perches on a tree" />
 </p>
 
-<h1 align="center">Hi, I'm Neelarghya 👋</h1>
-
-<p align="center">
-  <a href="https://github.com/NeelarghyaK">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=520&lines=Software+Engineer+%40+GreyOrange;Scheduling+fleets+of+warehouse+robots;Algorithms+%E2%80%A2+Systems+%E2%80%A2+Research;5%E2%98%85+CodeChef+%E2%80%A2+Codeforces+Expert" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/neelarghya-kundu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:neelarghyak10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.codechef.com/users/uleenneelu"><img src="https://img.shields.io/badge/CodeChef-5%E2%98%85%20(2105)-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef 5 star" /></a>
-  <a href="https://codeforces.com/profile/uleenneelu"><img src="https://img.shields.io/badge/Codeforces-Expert%20(1737)-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Expert" /></a>
-</p>
+<h2 align="center">Hi, I'm Neelarghya 👋</h2>
+<p align="center">Software engineer who loves algorithms, chess and making little games.</p>
 
 ---
 
-### 🧑‍💻 About me
+### 🎮 I make indie games
+**[A Call from Tomorrow](https://github.com/NeelarghyaK/a-call-from-tomorrow)**: my latest game, made in Godot.
 
-I'm a software engineer at **GreyOrange**, on the multi-agent task scheduling team. We plan the work of mixed fleets of warehouse robots in real time, using Java, OptaPlanner and constraint programming. I graduated from **IIT Kharagpur** (B.Tech, 2025).
+### 🎨 Research
+**[Conflict-Free Graph Coloring](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring)**: my B.Tech research project on conflict-free coloring of graphs. [Read the report](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring/blob/main/BTech_Report.pdf).
 
-- 🤖 **Now:** building scheduling for warehouses that run several kinds of robots together, in production
-- 🧩 **Into:** algorithms, graph theory, concurrency and systems that have to be fast *and* correct
-- 🏆 **Competitive programming:** 5★ on CodeChef (top 0.4%), Expert on Codeforces, winner of Kshitij Overnite 2024
-- 🌱 **Learning:** low-level design, distributed systems and ML
+### ⚔️ Competitive programming
+<a href="https://www.codechef.com/users/uleenneelu"><img src="https://img.shields.io/badge/CodeChef-5%E2%98%85%20%C2%B7%202105-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 5 star, 2105" /></a>
+<a href="https://codeforces.com/profile/uleenneelu"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Duleenneelu&query=%24.result%5B0%5D.maxRating&label=Codeforces%20Expert%20%C2%B7%20max&style=for-the-badge&logo=codeforces&logoColor=white&color=1F8ACB" alt="Codeforces Expert, max rating" /></a>
 
-### 🛠️ Tech I use
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,dart,flutter,rabbitmq,godot,git,linux,idea,vscode&perline=12" alt="Java, C++, C, Python, Dart, Flutter, RabbitMQ, Godot, Git, Linux, IntelliJ, VS Code" />
-</p>
-
-Also: OptaPlanner · constraint programming · InfluxDB · multithreading
-
-### 📌 Featured
-
-| | |
-|---|---|
-| 🎨 **[Conflict-Free Graph Coloring](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring)** | My B.Tech research project on conflict-free coloring of graphs (report inside) |
-| ⚔️ **[Competitive-Programming](https://github.com/NeelarghyaK/Competitive-Programming)** | CP theory notes and the code templates I use in contests |
-| 🎮 **[A Call from Tomorrow](https://github.com/NeelarghyaK/a-call-from-tomorrow)** | A small game I made for a game jam, in Godot |
-
-### ⚽ Away from the keyboard
-
-Football for my hall at IIT Kharagpur (2nd place, General Championship 2025) · Chess, 2100+ rapid on Lichess · Making small games
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NeelarghyaK&style=flat-square&color=3B82F6&label=profile+views" alt="Profile views" />
-</p>
+### ♟️ Chess
+<a href="https://lichess.org/@/NeElArGhYaK"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FNeElArGhYaK&query=%24.perfs.rapid.rating&label=Lichess%20rapid&style=for-the-badge&logo=lichess&logoColor=white&color=333333" alt="Lichess rapid rating" /></a>
+<a href="https://lichess.org/@/NeElArGhYaK"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flichess.org%2Fapi%2Fuser%2FNeElArGhYaK&query=%24.perfs.blitz.rating&label=Lichess%20blitz&style=for-the-badge&logo=lichess&logoColor=white&color=333333" alt="Lichess blitz rating" /></a>
+<a href="https://www.chess.com/member/bob_the_destructor"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Fbob_the_destructor%2Fstats&query=%24.chess_rapid.last.rating&label=Chess.com%20rapid&style=for-the-badge&logo=chessdotcom&logoColor=white&color=81B64C" alt="Chess.com rapid rating" /></a>
+<a href="https://www.chess.com/member/bob_the_destructor"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Fbob_the_destructor%2Fstats&query=%24.chess_blitz.last.rating&label=Chess.com%20blitz&style=for-the-badge&logo=chessdotcom&logoColor=white&color=81B64C" alt="Chess.com blitz rating" /></a>
