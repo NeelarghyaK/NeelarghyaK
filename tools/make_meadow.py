@@ -1,7 +1,7 @@
 """The profile banner: three pixel animals roaming at their own pace, plus a bird
 that flies in, perches on a pixel tree, looks around and flies off.
 Transparent background; CSS-only animation (safe for a GitHub README <img>).
-Run: python tools/make_meadow.py -> assets/meadow.svg"""
+Run: python tools/make_meadow.py -> assets/meadow.svg (now kept under assets/options/)"""
 from pathlib import Path
 from pixel import PAL, mirror, sprite
 from make_animals import catraffe, sausage, pad, overlay
@@ -128,22 +128,27 @@ def bird_layer():
 
 
 # ------------------------------------------------------------------ assemble
-css.append("@keyframes flip{0%{opacity:1}50%{opacity:0}100%{opacity:0}}"
-           "@keyframes face{0%{opacity:1}50%{opacity:0}100%{opacity:0}}")
-body.append(tree())
-for i, (fn, cycle, offset, period) in enumerate([
-    (capybara, 36, 0, 0.5),
-    (catraffe, 26, 15, 0.3),
-    (sausage, 18, 6, 0.25),
-]):
-    roamer(i, fn, cycle, offset, period)
-bird_layer()
+def build():
+    css.append("@keyframes flip{0%{opacity:1}50%{opacity:0}100%{opacity:0}}"
+               "@keyframes face{0%{opacity:1}50%{opacity:0}100%{opacity:0}}")
+    body.append(tree())
+    for i, (fn, cycle, offset, period) in enumerate([
+        (capybara, 36, 0, 0.5),
+        (catraffe, 26, 15, 0.3),
+        (sausage, 18, 6, 0.25),
+    ]):
+        roamer(i, fn, cycle, offset, period)
+    bird_layer()
 
-label = "Pixel animals wandering across, and a bird that perches on a tree"
-svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W * S}" height="{H * S}" '
-       f'shape-rendering="crispEdges" role="img" aria-label="{label}"><title>{label}</title>'
-       f'<style>{"".join(css)}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>'
-       f'{"".join(body)}</svg>')
-out = Path(__file__).resolve().parent.parent / "assets" / "meadow.svg"
-out.write_text(svg, encoding="utf-8")
-print(f"wrote {out.name}: {len(svg) // 1024} KB")
+    label = "Pixel animals wandering across, and a bird that perches on a tree"
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W * S}" height="{H * S}" '
+           f'shape-rendering="crispEdges" role="img" aria-label="{label}"><title>{label}</title>'
+           f'<style>{"".join(css)}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>'
+           f'{"".join(body)}</svg>')
+    out = Path(__file__).resolve().parent.parent / "assets" / "meadow.svg"
+    out.write_text(svg, encoding="utf-8")
+    print(f"wrote {out.name}: {len(svg) // 1024} KB")
+
+
+if __name__ == "__main__":
+    build()

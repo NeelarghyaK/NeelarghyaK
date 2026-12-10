@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/meadow.svg" width="100%" alt="Pixel animals wandering across, and a bird that perches on a tree" />
+  <img src="assets/banner.svg" width="100%" alt="Pixel art: a sausage dog chases a bunny, then the bunny chases the dog back, while a bird visits a tree" />
 </p>
 
 <h2 align="center">Hi, I'm Neelarghya 👋</h2>
