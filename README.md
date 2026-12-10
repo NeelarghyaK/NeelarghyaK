@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" width="100%" alt="Pixel art: a sausage dog chases a bunny, then the bunny chases the dog back, while a bird visits a tree" />
 </p>
 
-<h2 align="center">Hi, I'm Neelarghya 👋</h2>
+<h2 align="center">Hi, Neelarghya here.</h2>
 <p align="center">Software Engineer who loves algorithms, math, and building things.</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/neelarghya-kundu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -11,11 +11,11 @@
 
 ---
 
-### 🎮 I make indie games
-**[A Call from Tomorrow](https://neelarghya.itch.io/a-call-from-tomorrow)**: a short sci-fi puzzle game about shifting through time, made in Godot for GitHub Game Off 2026. [Play it on itch.io](https://neelarghya.itch.io/a-call-from-tomorrow) · [Source](https://github.com/NeelarghyaK/a-call-from-tomorrow)
+### 🎮 Games
+**[A Call from Tomorrow](https://neelarghya.itch.io/a-call-from-tomorrow)** · [Source](https://github.com/NeelarghyaK/a-call-from-tomorrow)
 
 ### 🎨 Research
-My B.Tech thesis at IIT Kharagpur was on **[Conflict-Free Graph Coloring](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring)**. [Read the report](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring/blob/main/BTech_Report.pdf).
+**[Conflict-Free Graph Coloring](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring)** · [Report](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring/blob/main/BTech_Report.pdf)
 
 ### ⚔️ Competitive programming
 <a href="https://www.codechef.com/users/uleenneelu"><img src="https://img.shields.io/badge/CodeChef%205%E2%98%85%20%C2%B7%20peak-2105-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=555555" alt="CodeChef 5 star, peak 2105" /></a>
