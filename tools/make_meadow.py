@@ -1,11 +1,11 @@
-"""The profile banner: six pixel animals roaming at their own pace, plus a bird
+"""The profile banner: three pixel animals roaming at their own pace, plus a bird
 that flies in, perches on a pixel tree, looks around and flies off.
 Transparent background; CSS-only animation (safe for a GitHub README <img>).
 Run: python tools/make_meadow.py -> assets/meadow.svg"""
 from pathlib import Path
 from pixel import PAL, mirror, sprite
 from make_animals import catraffe, sausage, pad, overlay
-from make_animals2 import capybara, fox, penguin, ducks
+from make_animals2 import capybara
 
 W, H, S = 168, 44, 5
 TREE_X, TREE_Y = 124, 9
@@ -132,12 +132,9 @@ css.append("@keyframes flip{0%{opacity:1}50%{opacity:0}100%{opacity:0}}"
            "@keyframes face{0%{opacity:1}50%{opacity:0}100%{opacity:0}}")
 body.append(tree())
 for i, (fn, cycle, offset, period) in enumerate([
-    (capybara, 34, 0, 0.5),
-    (ducks, 30, 21, 0.3),
-    (catraffe, 24, 8, 0.3),
-    (penguin, 28, 15, 0.25),
-    (sausage, 18, 4, 0.25),
-    (fox, 11, 7, 0.18),
+    (capybara, 36, 0, 0.5),
+    (catraffe, 26, 15, 0.3),
+    (sausage, 18, 6, 0.25),
 ]):
     roamer(i, fn, cycle, offset, period)
 bird_layer()
