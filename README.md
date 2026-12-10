@@ -14,7 +14,7 @@
 ### 🎮 Games
 **[A Call from Tomorrow](https://neelarghya.itch.io/a-call-from-tomorrow)** · [Source](https://github.com/NeelarghyaK/a-call-from-tomorrow)
 
-### 🎨 Research
+### 📚 Research
 **[Conflict-Free Graph Coloring](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring)** · [Report](https://github.com/NeelarghyaK/Conflict-Free-Graph-Coloring/blob/main/BTech_Report.pdf)
 
 ### ⚔️ Competitive programming
